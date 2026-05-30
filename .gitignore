@@ -1,0 +1,43 @@
+# --- Secrets / credentials (never commit) ---
+.env
+.env.*
+*.env
+default-env.json
+.cdsrc-private.json
+*secret*.json
+*secret*.yaml
+*secret*.yml
+*credential*
+service-key*.json
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+.hdbuserstore
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+# --- Node ---
+node_modules/
+dist/
+build/
+.next/
+# --- Data / model bloat ---
+*.parquet
+*.sst
+*.pickle
+*.pkl
+*.bin
+*.gz
+gen/
+# --- OS / editor ---
+.DS_Store
+.idea/
+*.log
